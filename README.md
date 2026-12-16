@@ -63,3 +63,12 @@ Procedural guides for agents and humans live in `skills/`:
 
 - `skills/indigo-theming/SKILL.md` — the theming system: palettes, semantic tokens, dark mode, fonts, rebranding
 - `skills/indigo-i18n/SKILL.md` — translation files, localized pages, locale-aware URLs, adding a language
+
+## License
+
+Copyright (c) 2026 Four Rays AB.
+
+This project is dual-licensed:
+
+- **Open Source (`AGPL-3.0-only`):** Licensed under the [GNU Affero General Public License v3.0](LICENSE). Any software or network service built with or derived from this repository must also be released under the AGPL-3.0 license.
+- **Commercial License:** To build, distribute, or host proprietary/closed-source software (free or paid) without releasing its source code under AGPL-3.0, contact [contact@4rays.net](mailto:contact@4rays.net) for a commercial license.
